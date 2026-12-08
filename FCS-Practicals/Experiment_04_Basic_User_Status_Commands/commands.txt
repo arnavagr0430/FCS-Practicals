@@ -1,0 +1,19 @@
+Aim: Execute basic and user status commands in Linux.
+
+su username   -> switch to another user
+sudo cmd      -> run command with root/admin privileges
+man ls        -> open manual page for ls
+help cd       -> help for shell built-in commands
+history       -> show previously executed commands
+who           -> show users currently logged in
+whoami        -> show current username
+id            -> show user ID (UID) and group ID (GID)
+uname -a      -> show all system and kernel info
+uptime        -> show how long system has been running
+free -h       -> show RAM and swap usage
+tty           -> show current terminal device name
+cal           -> display calendar for current month
+date          -> display current date and time
+hostname      -> display system hostname
+clear         -> clear terminal screen
+reboot        -> restart the system (requires sudo; run only when needed)

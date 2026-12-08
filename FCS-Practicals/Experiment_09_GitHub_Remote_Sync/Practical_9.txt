@@ -1,0 +1,17 @@
+Aim: Create and manage a GitHub repository and synchronize local and remote repositories.
+
+Steps:
+1. Created a new repository on GitHub (FCS-Practicals).
+2. Linked local folder to remote repo:
+   git init
+   git add .
+   git commit -m "initial upload"
+   git branch -M main
+   git remote add origin https://github.com/<username>/<repo>.git
+   git push -u origin main
+
+3. To pull changes made on GitHub:
+   git pull origin main
+
+4. To clone a repo:
+   git clone https://github.com/<username>/<repo>.git

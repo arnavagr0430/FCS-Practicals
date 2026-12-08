@@ -1,0 +1,13 @@
+Aim: Understand virtualization by creating and using a virtual machine in a virtualization environment.
+
+Steps followed:
+1. Installed Oracle VirtualBox (Type-2 Hypervisor) on the host computer.
+2. Downloaded Ubuntu ISO image.
+3. Created a new VM with 2 GB RAM, 2 CPU cores, and 25 GB virtual hard disk.
+4. Booted from the ISO and installed Ubuntu.
+5. Opened terminal inside the guest OS and verified system info:
+   uname -a
+   lscpu
+   free -h
+
+(Add screenshots of VirtualBox and running Ubuntu VM here)

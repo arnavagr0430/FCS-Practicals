@@ -1,0 +1,17 @@
+Aim: Write programs to create and manage processes using fork(), exec(), and wait().
+
+1. fork_demo.c:
+Creates a child process using fork().
+- fork() returns 0 to the child process.
+- fork() returns the child's PID to the parent process.
+- fork() returns -1 if creation fails.
+
+2. exec_wait.c:
+Child process runs 'ls -l' using execlp(), while parent calls wait(NULL) so it waits for the child to finish before exiting.
+
+Compile & Run:
+gcc fork_demo.c -o fork_demo
+./fork_demo
+
+gcc exec_wait.c -o exec_wait
+./exec_wait

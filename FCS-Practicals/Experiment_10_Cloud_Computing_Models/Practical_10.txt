@@ -1,0 +1,17 @@
+Aim: Understand cloud computing concepts, service models (IaaS, PaaS, SaaS) and deployment models.
+
+Service Models:
+1. IaaS (Infrastructure as a Service): Provides virtualized hardware (VMs, storage, networks).
+   Examples: AWS EC2, Google Compute Engine, Azure VMs.
+2. PaaS (Platform as a Service): Provides runtime and platform to deploy apps without managing servers.
+   Examples: Google App Engine, Heroku, Render.
+3. SaaS (Software as a Service): Ready-to-use software over the internet.
+   Examples: Gmail, Google Docs, GitHub.
+
+Deployment Models:
+- Public Cloud: Shared cloud infrastructure over the internet (AWS, GCP, Azure).
+- Private Cloud: Dedicated to a single organization.
+- Hybrid Cloud: Mix of public and private cloud.
+- Community Cloud: Shared by organizations with similar goals/requirements.
+
+(Add screenshots of cloud console exploration in this folder)

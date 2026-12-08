@@ -1,0 +1,17 @@
+Aim: Execute Directory-oriented commands (cd, pwd, mkdir, rmdir) and their options.
+
+pwd           -> prints current working directory
+pwd -P        -> prints physical path (resolves symlinks)
+pwd -L        -> prints logical path
+
+mkdir test            -> creates a directory
+mkdir -p a/b/c        -> creates nested directories
+mkdir -v logs         -> verbose output
+
+cd a/b                -> move into nested directory
+cd ..                 -> move one level up
+cd -                  -> go back to previous directory
+
+rmdir logs            -> removes empty directory
+rmdir -p a/b/c        -> removes nested empty directories
+rmdir -v test         -> verbose removal

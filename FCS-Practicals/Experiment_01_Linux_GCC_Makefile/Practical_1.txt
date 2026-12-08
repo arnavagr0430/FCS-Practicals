@@ -1,0 +1,26 @@
+Aim:
+a) Installation, configuration and customisation of Linux
+b) Introduction to GCC compiler: compilation and execution of C programs
+c) Time stamping and automating execution using makefile
+
+1. Linux Installation & Setup:
+- Installed Ubuntu Linux and updated system packages:
+  sudo apt update
+  sudo apt upgrade
+- Installed gcc and make:
+  sudo apt install build-essential
+- Added custom aliases in ~/.bashrc:
+  alias ll='ls -la'
+  alias c='clear'
+
+2. GCC Basics:
+  gcc hello.c -o hello
+  ./hello
+
+3. Time stamping & Makefile:
+- Checked file modification time with: ls -l and stat main.c
+- Used touch add.c to update timestamp and ran make again to see only add.o and calc rebuild.
+- Commands:
+  make
+  ./calc
+  make clean

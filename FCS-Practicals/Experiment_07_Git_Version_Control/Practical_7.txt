@@ -1,0 +1,21 @@
+Aim: Understand version control concepts and perform basic Git operations (init, add, commit, log).
+
+Commands used:
+1. Configure user:
+   git config --global user.name "Your Name"
+   git config --global user.email "you@example.com"
+
+2. Create repo:
+   mkdir my_repo
+   cd my_repo
+   git init
+
+3. Stage and commit:
+   echo "Hello Git" > file.txt
+   git status
+   git add file.txt
+   git commit -m "first commit"
+
+4. View commit history:
+   git log
+   git log --oneline

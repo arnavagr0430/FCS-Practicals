@@ -1,0 +1,25 @@
+Aim: Basic Commands of Linux OS (Navigation, File manipulation, Viewing, whereis, whatis)
+
+1. Navigation:
+ls            -> list files and folders
+ls -l         -> long listing with permissions and size
+ls -a         -> show hidden files
+ls -lh        -> human readable file sizes
+cd folder     -> change directory
+cd ..         -> go to parent directory
+cd ~          -> go to home directory
+
+2. File Manipulation:
+cp a.txt b.txt        -> copy file
+cp -r dir1 dir2       -> copy directory recursively
+mv b.txt c.txt        -> rename or move file
+rm c.txt              -> delete file
+rm -i a.txt           -> ask before deleting
+rm -r dir2            -> delete directory
+
+3. Viewing & Info:
+cat a.txt             -> display file content
+cat -n a.txt          -> display with line numbers
+less a.txt            -> view large file page by page (q to quit)
+whereis ls            -> locate binary, source and man page
+whatis ls             -> short one-line description of command

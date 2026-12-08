@@ -1,0 +1,8 @@
+Aim: Analyze computer system performance using top, htop, vmstat, iostat, and free.
+
+Commands used:
+- top         : real-time view of CPU, memory, and running processes
+- htop        : interactive process viewer (sudo apt install htop)
+- vmstat 1 5  : memory, swap, I/O, and CPU stats every 1 second
+- iostat      : CPU and disk I/O statistics (from sysstat package)
+- free -h     : summary of RAM and swap usage

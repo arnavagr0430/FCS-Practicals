@@ -1,0 +1,7 @@
+Aim: Execute basic Linux CLI operations for file management, directory navigation, file viewing, and command help.
+
+Commands practiced:
+- Navigation: pwd, cd, ls -la
+- File ops: touch notes.txt, cp notes.txt copy.txt, mv copy.txt backup.txt, rm backup.txt
+- Viewing: cat notes.txt, head -n 5 notes.txt, tail -n 5 notes.txt, less notes.txt
+- Help: man ls, ls --help, whatis cp

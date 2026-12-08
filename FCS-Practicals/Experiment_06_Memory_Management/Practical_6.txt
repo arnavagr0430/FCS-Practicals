@@ -1,0 +1,13 @@
+Aim: Implement Linux memory management commands (free, vmstat) and memory allocation system calls (malloc, sbrk).
+
+1. Commands:
+free -h      -> shows total, used, free RAM and swap in human readable form
+vmstat 1 5   -> prints virtual memory, CPU, and process stats every 1 sec (5 times)
+
+2. Programs:
+- malloc_demo.c: allocates dynamic memory on the heap using malloc() and frees it with free().
+- sbrk_demo.c: checks and moves the program break using sbrk().
+
+Compile & Run:
+gcc malloc_demo.c -o malloc_demo && ./malloc_demo
+gcc sbrk_demo.c -o sbrk_demo && ./sbrk_demo
