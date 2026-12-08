@@ -2,8 +2,8 @@
 
 Fundamentals of Computer Science (Sem 1) practical files and programs.
 
-Name: [Your Name]
-Roll No: [Your Roll No]
+Name: Arnav Agrawal
+Roll No: 2610990430
 
 ## Folders
 - Practical_1: Linux setup, GCC basics, time stamping and makefile
